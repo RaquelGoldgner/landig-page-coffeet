@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Geo:ital@0;1&family=Knewave&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Slabo+13px&family=Slabo+27px&family=Teko&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+
+body {
+    background-color: #1f1517;
+    color: #ffffff;
+}
+
+html{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+nav {
+     max-width: 1200px;
+     margin: auto;
+     padding: 1.5rem 10rem;
+
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     align-items: center;
+    
+}
+.logo {
+    font-family: 'Knewave', cursive;
+    font-size: 2rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    color: #fff2e780;
+}
+
+.github {
+   
+    color: #fff2e7;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+.principal {
+    background: #181012;
+}
+.hero {
+    background: #181012;
+
+    max-width: 1120px;
+    height: 60vh;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6rem;
+    
+    padding: 0rem 2rem;
+    margin: auto;
+    overflow: clip;
+
+  
+}
+
+.hero-conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.destaque {
+    font-family: 'Slabo 27px', cursive;
+    font-size: 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.marrom {
+    color: #a45a49;
+}
+
+.amarelo {
+    color: #e7a80e;
+}
+
+h1 {
+    font-family: 'Montserrat', cursive;
+    font-size: 3.5rem;
+    font-weight: 800;
+}
+
+hr {
+    border-color: #a45a49;
+}
+
+.subtitulo {
+    color: #c7bab3;
+    font-family: 'Slabo 13px', cursive;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.galeria {
+    max-width: 75%;
+
+    column-count: 4;
+    margin: -1rem;
+    column-gap: 1rem;
+    
+}
+.galeria > figure >img {
+    width: 100%;
+    border-radius: 0.5rem;
+   
+}
+
+.botão-conteiner {
+    width: 100%;
+    max-width: 1120px;
+    margin: auto;
+    transform: translate("0, -50%");
+
+}
+
+button {
+    background: #a45a49;
+
+    border: none;
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+
+.receita {
+    display: flex;
+    flex-direction: column;
+
+    max-width: 1120px ;
+    padding: 3rem 2rem;
+    margin: auto;
+}
+
+.receita-cabeçalho {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.receita-titulo {
+    font-family: 'Montserrat', cursive;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff2e7;
+}
+.receita-subtitulo {
+    font-family: 'Slabo 27px', cursive;
+    font-size: 1rem;
+    font-weight: 400;
+    color: #c7bab3;
+}
+
+.receita-card-container {
+    padding:0rem 10rem ;
+    display: flex0;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.receitas-card {
+    background: #2a1a1c;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    flex-basis: 29rem;
+    margin-top: 2rem;
+}
+
+.receitas-card-cabeçalho {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: end;
+
+}
+
+.receita-detalhes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.receita-titulo {
+    font-family: 'Montserrat', cursive;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff2e7;
+}
+
+.receitas-avaliação {
+    font-family: 'Slabo 13px', cursive;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #c7bab3;
+}
+
+.receita-descrição {
+    font-family: 'Slabo 13px', cursive;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #c7bab3;
+}
+
+.receita-autor {
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   gap: 0.5rem;
+
+}
+
+.receita-autor img {
+    width: 1.5rem;
+    border-radius: 20rem;
+}
+
+.receitas-nome {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #c7bab3;
+}
+
+footer {
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    background: #23181a;
+
+}   
+
+footer-copy {
+    font-family: 'Slabo 13px', cursive;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #fff2e7;
+}   
+
+.footer-autor {
+    font-family: 'Slabo 27px', cursive;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #c7bab3;
+}
